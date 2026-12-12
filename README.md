@@ -1,5 +1,7 @@
 # BRAIN GEM
 
+![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
+
 BRAIN GEM is a standalone Bayesian field notebook and chambered-memory engine. It organizes questions, competing claims, explicit evidence updates, deterministic and stochastic chambers, and next-test decisions in one inspectable, append-only history.
 
 ## Zoe One: shared full autonomy
