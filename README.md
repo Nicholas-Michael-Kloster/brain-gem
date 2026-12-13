@@ -1,3 +1,5 @@
+> **Consolidated Repository Notice:** `brain-gem` is now maintained inside [**Zoe**](https://github.com/Nicholas-Michael-Kloster/Zoe/tree/main/dorothy-brain-observatory).
+
 # BRAIN GEM
 
 ![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
